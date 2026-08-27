@@ -1,0 +1,28 @@
+{
+  "totalConversions": 2,
+  "totalJsonChars": 691,
+  "totalTsonChars": 442,
+  "totalJsonTokens": 173,
+  "totalTsonTokens": 112,
+  "totalSavedTokens": 61,
+  "overallSavingsPercentage": 36.03,
+  "lastUpdated": "2026-08-27T11:39:01.309Z",
+  "history": [
+    {
+      "timestamp": "2026-08-27T11:39:01.309Z",
+      "jsonTokens": 63,
+      "tsonTokens": 33,
+      "savedTokens": 30,
+      "savingsPercentage": 48.81,
+      "docCount": 2
+    },
+    {
+      "timestamp": "2026-08-27T11:39:01.309Z",
+      "jsonTokens": 110,
+      "tsonTokens": 79,
+      "savedTokens": 31,
+      "savingsPercentage": 28.7,
+      "docCount": 2
+    }
+  ]
+}
